@@ -21,7 +21,8 @@ Recall the evolution of platforms for Web applications.
 - Single page applications (JavaScript) - AngularJS (2010), React (2013), Vue.js (2014), rewrite of Angular (2016), Next.js (2026)
 
 Development teams driven by time-to-market pressures necessarily chose the best available technology at the start of a project. By the time they delivered, the next generation of technology would make their obsoleted design choices look foolish. Sunk cost fallacy would prevail, as the entrenched code base cripples the product, whose architecture is now frozen in an ice age, as management is resistant to rewrite. They probably anticipate being overtaken again. They would be correct.
-technology innovated on a multi-year cadence per generation. Even at that pace, development teams were challenged to keep up. Entrenched code and skill sets are extremely difficult to leave behind.
+
+Technology innovated on a multi-year cadence per generation. Even at that pace, development teams were challenged to keep up. Entrenched code and skill sets are extremely difficult to leave behind.
 
 Today (April 2026), in the face of AI innovations roughly doubling every 7 months with some areas doubling every 2 to 4 months, while inference cost is halving every 2-4 months. This pace is beyond most people's ability to adapt to, and it is far faster than most people are able to make accurate predictions ahead of. We live in the singularity.
 
