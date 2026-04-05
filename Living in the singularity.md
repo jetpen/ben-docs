@@ -1,5 +1,4 @@
-
-Web application # What is the singularity?
+# What is the singularity?
 
 «The technological singularity (often simply called "the Singularity" in AI contexts) is a hypothetical future point in time when artificial intelligence surpasses human intelligence in every meaningful way—leading to an intelligence explosion that makes the future of humanity and civilization unpredictable and fundamentally transformed.» -Grok
 
